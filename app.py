@@ -12,7 +12,7 @@ import time
 # PAGE CONFIG  (must be first Streamlit call)
 # ─────────────────────────────────────────────
 st.set_page_config(
-    page_title="Heart Disease AI Predictor",
+    page_title="Cardioguard-AI",
     page_icon="❤️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -417,7 +417,7 @@ with st.sidebar:
     st.markdown("""
     <div style='text-align:center; padding: 1.2rem 0 1rem 0;'>
         <div style='font-size:3rem;'>❤️</div>
-        <div style='font-size:1.1rem; font-weight:700; color:#ff6b9d;'>CardioAI</div>
+        <div style='font-size:1.1rem; font-weight:700; color:#ff6b9d;'>Cardioguard-AI</div>
         <div style='font-size:.75rem; color:rgba(255,255,255,0.45); margin-top:4px;'>Heart Disease Prediction System</div>
     </div>
     <hr style='border:1px solid rgba(255,255,255,0.08); margin: .5rem 0 1.2rem 0;'>
@@ -829,7 +829,7 @@ if st.session_state.prediction_made and st.session_state.last_result:
             &nbsp;&nbsp;
             <span class='risk-badge {r["risk_badge_class"]}'>{r["risk_emoji"]} {r["risk_level"]} Risk — {r["p_disease"]*100:.1f}%</span>
             <div style='font-size:.78rem; color:rgba(255,255,255,0.4); margin-top:.5rem;'>
-                Generated on {datetime.now().strftime("%d %B %Y at %H:%M")}  ·  CardioAI v2.0
+                Generated on {datetime.now().strftime("%d %B %Y at %H:%M")}  ·  Cardioguard-AI v2.0
             </div>
         </div>
         """, unsafe_allow_html=True)
@@ -892,10 +892,10 @@ st.markdown("""
             border-radius:16px; border:1px solid rgba(255,255,255,0.06);'>
     <div style='font-size:1.5rem; margin-bottom:.5rem;'>❤️</div>
     <div style='font-size:.85rem; color:rgba(255,255,255,0.35); line-height:1.8;'>
-        <b style='color:rgba(255,255,255,0.6);'>CardioAI Heart Disease Prediction System v2.0</b><br>
+        <b style='color:rgba(255,255,255,0.6);'>Cardioguard-AI Heart Disease Prediction System v2.0</b><br>
         Built with Streamlit · Plotly · scikit-learn &nbsp;|&nbsp; 
         For educational purposes only — not a substitute for medical advice.<br>
-        © 2025 CardioAI · Always consult a qualified healthcare professional.
+        © 2025 Cardioguard-AI · Always consult a qualified healthcare professional.
     </div>
 </div>
 """, unsafe_allow_html=True)
